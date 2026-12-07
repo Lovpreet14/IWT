@@ -1,0 +1,58 @@
+Client–Server Architecture
+Client–Server Architecture is a computing model in which a central server hosts, delivers, and manages most of the resources and services requested by one or more client devices over a network.
+Components of Client–Server Architecture
+The following components work together to enable communication, processing, and service delivery in a client-server system:
+•	Client: A device or application (such as a web browser or mobile app) that sends requests to the server and displays the received results to users.
+•	Server: A central system that processes client requests, manages resources, and returns appropriate responses.
+•	Network: Provides the communication channel between clients and servers, enabling reliable data transfer.
+•	Middleware: Acts as a bridge between components by handling services such as authentication, messaging, and logging.
+•	Database: Stores, organizes, and manages application data while ensuring security and consistency.
+•	User Interface (UI): The front-end component through which users interact with the application and view results.
+•	Application Logic: Contains the business rules and processing logic that handle requests and coordinate data flow between components.
+Importance in System Design
+•	Centralized Management: Simplifies maintenance, monitoring, and security by managing resources from a single server.
+•	Scalability: Supports growth by adding or upgrading servers without major changes to the system.
+•	Resource Optimization: Efficiently distributes workload between clients (interaction) and servers (processing & storage).
+•	Reliability and Availability: Ensures continuous service using redundancy, backups, and load balancing.
+•	Enhanced Security: Improves data protection through centralized control, encryption, and authentication.
+How Client–Server Architecture Works
+1.	The Client Initiates a Request: You (the client) perform an action like entering a URL, clicking a link, or submitting a form. That action triggers an HTTP request to a server.
+2.	The Request Travels Over the Network: This request is sent over the internet to the server’s IP address using TCP/IP.
+3.	The Server Receives and Processes the Request: The server listens on a specific port, processes the request, runs business logic, queries a database if needed, and prepares a response.
+4.	The Server Sends Back a Response: Once processing is done, the server sends back the result (such as an HTML webpage, CSS/JS files, images, or JSON data).
+5.	The Client Displays the Response: The browser receives the response and renders it on the screen.
+Key Technologies Involved
+•	HTTP/HTTPS: The primary protocols used by web browsers and web servers for communication (HTTPS adds encryption).
+•	DNS (Domain Name System): Translates human-friendly domain names (like chitkara.edu.in) into server IP addresses.
+•	TCP/IP: The underlying protocol suite that ensures data packets are delivered reliably between client and server.
+•	Ports: Servers listen on specific ports (such as Port 80 for HTTP and Port 443 for HTTPS) to accept incoming requests.
+Types of Client–Server Architectures
+1.	1-Tier Architecture (Monolithic Model): Everything—the user interface, business logic, and data storage—resides on a single machine or within the same application.
+o	Example: Microsoft Excel or local desktop utilities.
+2.	2-Tier Architecture: The client communicates directly with a central database server without an intermediate application layer.
+o	Example: A desktop application connecting directly to a central database.
+o	Pros: Simple and fast for a small number of users; easy to implement.
+o	Cons: Poor scalability as more clients are added; potential performance bottlenecks on the server; difficult to update logic across clients.
+3.	3-Tier Architecture: Introduces a dedicated Application Layer (business logic layer) between the Client (Presentation Layer) and the Database Server (Data Layer).
+o	Example: A modern web application where a browser interacts with a web/application server, which then queries a database server.
+o	Pros: Better scalability, centralized logic, and improved security.
+o	Cons: More complex to build than 1- or 2-tier setups; slight latency between layers if not optimized.
+4.	N-Tier Architecture: Builds on the 3-tier model by adding specialized layers for caching, load balancing, authentication, or API gateways, enabling high modularity and large-scale performance.
+________________________________________
+Observing HTTP Requests and Responses using Browser Developer Tools
+Steps to Observe HTTP Traffic
+1.	Open Google Chrome (or any modern web browser) and press F12 or Ctrl + Shift + I (or right-click anywhere on the page and select Inspect) to open Browser Developer Tools.
+2.	Select the Network tab in the Developer Tools panel.
+3.	Type a website URL (e.g., https://chitkara.edu.in) in the address bar and press Enter (or press Ctrl + R to reload the page).
+4.	Observe the waterfall list of HTTP requests generated for the HTML document, CSS stylesheets, JavaScript files, and images.
+5.	Click on the main document request at the top of the list to inspect its Headers, Preview, and Response tabs.
+Key Observations
+•	Request URL & Method: Displays the exact target URL and the HTTP request method used (GET to retrieve a webpage/resource, or POST when sending form data).
+•	Status Code: Shows the server's response status:
+o	200 OK – Request succeeded and the resource was returned.
+o	304 Not Modified – Browser loaded the file from local cache.
+o	404 Not Found – Requested resource does not exist on the server.
+•	Request Headers: Metadata sent by the client browser, including User-Agent (browser and OS info), Accept (supported file formats), and Host.
+•	Response Headers: Metadata sent back by the server, including Content-Type (e.g., text/html; charset=UTF-8), Server, Date, and Cache-Control.
+•	Response Tab: Displays the raw HTML code returned by the server before the browser renders it visually.
+
