@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My College Portal</title>
+</head>
+
+<body bgcolor="lavender">
+
+<header align="center">
+    <img src="chitkara_logo.png" alt="Chitkara University Official Logo" width="30">
+    <h1>MY COLLEGE STUDENT PORTAL</h1>
+    <p>Manage your classes, subjects and college updates here.</p>
+    <nav aria-label="Main navigation">
+        <h3>
+            <a href="#dashboard">Home</a> |
+            <a href="#schedule">Timetable</a> |
+            <a href="#announcements">Updates</a> |
+            <a href="#registration">Registration</a>
+        </h3>
+    </nav>
+</header>
+
+
+<main>
+
+<section id="dashboard">
+    <h2>My Dashboard</h2>
+    <p>Quick access to your academic details.</p>
+
+    <button type="button">Check Grades</button>
+    <button type="button">View Timetable</button>
+    <button type="button">Pay Fees</button>
+</section>
+
+<section id="schedule">
+    <h2>Weekly Class Timetable</h2>
+
+    <table border="1" cellpadding="4" cellspacing="0" width="100%">
+        <caption>Weekly Class Schedule</caption>
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">09:00-10:30</th>
+                <td>Web Dev.</td>
+                <td>Data Structures</td>
+                <td>Web Dev.</td>
+                <td>Data Structures</td>
+                <td>Lab</td>
+            </tr>
+            <tr>
+                <th scope="row">10:45-12:15</th>
+                <td>Maths</td>
+                <td>Cyber Security</td>
+                <td>Maths</td>
+                <td>Cyber Security</td>
+                <td>Library</td>
+            </tr>
+            <tr>
+                <th scope="row">01:30-03:00</th>
+                <td>Business</td>
+                <td>UI/UX</td>
+                <td>Business</td>
+                <td>UI/UX</td>
+                <td>Project</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<hr>
+
+<section id="announcements">
+    <h2>College Updates</h2>
+    <ul>
+        <li><strong>Exams:</strong> Winter exam dates are available on the notice board.</li>
+        <li><strong>Holidays:</strong> Winter vacations start December 24 and college reopens January 3.</li>
+    </ul>
+</section>
+
+<section id="registration">
+    <h2>Subject Registration</h2>
+    <p>Enter your details and select one elective.</p>
+
+    <form>
+        <label for="student-name">Your Name:</label>
+        <input type="text" id="student-name" name="studentName"
+               placeholder="Full name" required>
+
+        <br><br>
+
+        <label for="student-id">Student ID:</label>
+        <input type="text" id="student-id" name="studentID"
+               placeholder="Enter ID" required>
+
+        <br><br>
+
+        <fieldset>
+            <legend>Select an Elective:</legend>
+
+            <input type="radio" id="subject1" name="elective"
+                   value="Data Science" required>
+            <label for="subject1">Data Science</label>
+
+            <input type="radio" id="subject2" name="elective"
+                   value="Business Management">
+            <label for="subject2">Business Management</label>
+
+            <input type="radio" id="subject3" name="elective"
+                   value="Cyber Security">
+            <label for="subject3">Cyber Security</label>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+    </form>
+
+    <p role="status">Thank you! Please submit your form to complete registration.</p>
+    <p><strong>Notice:</strong> Check your details before submitting.</p>
+</section>
+
+</main>
+<footer>
+    <p align="center">2026 My College Portal. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
