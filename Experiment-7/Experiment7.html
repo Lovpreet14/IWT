@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Registration</title>
+</head>
+
+<body bgcolor="#E8F4F8">
+
+    <h1 align="center">Student Admission Form</h1>
+
+    <form>
+
+        <h2>1. Personal Information</h2>
+
+        Full Name: <input type="text" minlength="5" maxlength="20" placeholder="Enter your name" size="16" required/>
+        Age: <input type="number" min="1" max="99" placeholder="Age" size="5" required/>
+        Gender:
+        <input type="radio" name="gender" required/>Male
+        <input type="radio" name="gender"/>Female
+
+        <br><br>
+
+        DOB: <input type="date" min="2005-01-01" max="2011-01-01" required/>
+        Nationality: <input type="text" maxlength="10" size="10" placeholder="Indian"/>
+        Category:
+        <select name="category">
+            <option>General</option>
+            <option>OBC</option>
+            <option>SC</option>
+            <option>ST</option>
+            <option>EWS</option>
+        </select>
+
+        <br><br>
+
+        Email: <input type="email" maxlength="25" size="20" placeholder="example@gmail.com" required/>
+        Password: <input type="password" maxlength="20" size="18" placeholder="Enter password" required/>
+
+        <hr>
+
+        <h2>2. Parent Information</h2>
+
+        Father's Name: <input type="text" minlength="5" maxlength="20" size="19" placeholder="Father's name" required/>
+        Contact: <input type="tel" pattern="[0-9]{10}" maxlength="10" size="15" placeholder="10 digit number" required/>
+
+        <br><br>
+
+        Father's Email: <input type="email" maxlength="25" size="20" placeholder="father@gmail.com"/>
+
+        <br><br>
+
+        Mother's Name: <input type="text" minlength="5" maxlength="20" size="19" placeholder="Mother's name" required/>
+        Contact: <input type="tel" pattern="[0-9]{10}" maxlength="10" size="15" placeholder="10 digit number" required/>
+
+        <br><br>
+
+        Mother's Email: <input type="email" maxlength="25" size="20" placeholder="mother@gmail.com"/>
+
+        <hr>
+
+        <h2>3. Address Information</h2>
+
+        House / Flat No.: <input type="text" maxlength="30" size="22" placeholder="Enter house number"/>
+        City: <input type="text" size="18" placeholder="Enter city" required/>
+
+        <br><br>
+
+        PIN Code: <input type="text" pattern="[0-9]{6}" maxlength="6" size="10" placeholder="6 digits" required/>
+        State: <input type="text" size="15" placeholder="Enter state" required/>
+        Country: <input type="text" size="12" placeholder="India" required/>
+
+        <hr>
+
+        <h2>4. Academic Details</h2>
+
+        Course:
+        <select name="course">
+            <option>BE CSE</option>
+            <option>BE CSE AI/ML</option>
+            <option>BE CSE AI & FT</option>
+        </select>
+
+        Current Year:
+        <select name="year">
+            <option>Year 1</option>
+            <option>Year 2</option>
+            <option>Year 3</option>
+            <option>Year 4</option>
+        </select>
+
+        <hr>
+
+        <h2>5. Document Verification</h2>
+
+        Select submitted documents:
+
+        <br><br>
+
+        <input type="checkbox"/> Aadhaar Card
+        <input type="checkbox"/> Class 10 Marksheet
+        <input type="checkbox"/> Class 12 Marksheet
+
+        <br><br>
+
+        <input type="checkbox"/> Migration Certificate
+        <input type="checkbox"/> School Leaving Certificate
+
+        <br><br>
+
+        <input type="checkbox"/> Character Certificate;
+        <input type="checkbox"/> JEE Main Scorecard
+
+        <br><br>
+
+        <input type="checkbox"/> Medical Fitness Certificate
+
+        <br><br>
+
+        Upload Photograph:
+        <input type="file" accept=".jpg,.jpeg" required/>
+
+        <br><br>
+
+        <input type="checkbox" required/>
+        I declare that the information provided above is correct.
+
+        <br><br>
+
+        <input type="reset"/>
+        <input type="submit" value="Register"/>
+
+    </form>
+
+</body>
+</html>
