@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<head>
+    <title>College Student Portal</title>
+</head>
+
+<body bgcolor="#E8F4F8">
+
+    <h1 align="center">UNIVERSITY STUDENT PORTAL</h1>
+
+    <p align="center">Welcome to our student portal! Here you can check important updates, manage your academic details and get information about college activities.</p>
+
+    <h3 align="center">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#registration">Registration</a>
+        <a href="#alerts">System Feedback</a>
+    </h3>
+
+    <h2 id="dashboard">Student Dashboard</h2>
+
+    <p>Students can use these options to check their results, view class timings and manage their fee details.</p>
+
+    <p>
+        <button type="button">Check My Semester Grades</button>
+        <button type="button">View Class Timetable</button>
+        <button type="button">Pay College Fees</button>
+    </p>
+
+    <h2 id="announcements">Latest Campus Announcements</h2>
+
+    <ul>
+        <li><b>Final Exams:</b> The winter exam timetable is now available on the college notice board.</li>
+        <br>
+        <li><b>Winter Holidays:</b> Our college will remain closed from December 24th to January 3rd for winter vacations.</li>
+        <br>
+        <li><b>Class Schedule:</b> Students can check the updated weekly timetable on the ERP portal.</li>
+    </ul>
+
+    <h2 id="registration">Course Registration Form</h2>
+
+    <p>Fill in your details and choose the elective subject you want to study this semester.</p>
+
+    <form>
+        Full Name:
+        <input type="text" id="student-name" name="studentName" size="25" placeholder="Enter your full name" required>
+
+        Student ID Number:
+        <input type="text" id="student-id" name="studentID" size="25" placeholder="e.g., STU-12345" required>
+
+        <br><br>
+
+        <label for="semester">Your Current Semester:</label>
+        <select id="semester" name="semester">
+            <option value="sem1">Semester 1</option>
+            <option value="sem2">Semester 2</option>
+            <option value="sem3">Semester 3</option>
+            <option value="sem4">Semester 4</option>
+        </select>
+
+        <br><br>
+
+        <b>Choose Your Elective Subject:</b>
+        <br><br>
+
+      <input type="radio" name="elective"> Introduction to Data Science
+      <input type="radio" name="elective"> Business Management Basics
+      <input type="radio" name="elective"> Fundamentals of Cyber Security
+
+        <br>
+
+        <p>
+            <label for="remarks">Any Questions or Suggestions?</label>
+            <br>
+            <textarea id="remarks" name="remarks" rows="3" cols="65" placeholder="Write your message here..."></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Submit My Form">
+            <input type="reset" value="Clear Details">
+        </p>
+    </form>
+
+    <h2 id="alerts">Portal Alerts & System Feedback</h2>
+
+    <p><b>Success!</b>Your details have been submitted successfully.</p>
+    <p><b>Important Notice:</b>Please check all your details before submitting the form.</p>
+
+    <footer align="center">
+        2026 University Student Portal. All rights reserved.
+    </footer>
+
+</body>
+</html>
+
