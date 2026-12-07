@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 20px;
+        }
+
+        .content {
+            background-color: #e1f5fe;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        h2 {
+            color: #1565c0;
+            font-size: 22px;
+        }
+
+        .example {
+            color: darkgreen;
+            font-style: italic;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="background-color: #263238; color: white; text-align: center; padding: 20px;">
+        CSS and Its Different Methods
+    </h1>
+
+    <div class="content">
+        <h2>01. Inline Styling</h2>
+
+        <p class="example">
+            Inline CSS allows us to add styles directly to an HTML tag with the help of the style attribute.
+        </p>
+
+        <p>
+            It is an easy way to change the color, size or background of a particular element. We can use it when we need to make a small change in a webpage. But adding too many inline styles can make the code lengthy.
+        </p>
+    </div>
+
+    <div class="content">
+        <h2>02. Internal Styling</h2>
+
+        <p id="red-text">
+            Internal CSS is added inside the style tag in the head part of an HTML document.
+        </p>
+
+        <p>
+            It allows us to design a webpage from one place without making a separate CSS file. It is mostly useful for pages that have their own design and do not need to share styles with other pages.
+        </p>
+
+        <p class="uppercase-text">
+            internal css is used within the same html document.
+        </p>
+    </div>
+
+    <div class="external-box">
+        <h2>03. External Styling</h2>
+
+        <p>
+            External CSS is written in a different file and connected to HTML using the link tag. The CSS file usually has the .css extension.
+        </p>
+
+        <p>
+            It makes website designing easier because one stylesheet can be used for multiple webpages. We only need to edit the CSS file to update the design of all connected pages.
+        </p>
+    </div>
+
+    <div class="ending">
+        <h3>Why Do We Use CSS?</h3>
+        <p>CSS makes webpages more attractive, organized and easy to read.</p>
+    </div>
+
+</body>
+</html>
