@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Admission Form</title>
+</head>
+<body bgcolor="lavender">
+    <h1 align="center">College Student Admission Form</h1>
+    <form>
+        <h2>1. Student Information</h2>
+        Full Name: <input type="text" name="fullname" size="20"/>
+        Age: <input type="number" name="age" size="10"/>
+        Gender:
+        <input type="radio" name="gender" value="Male"/> Male
+        <input type="radio" name="gender" value="Female"/> Female
+        <br><br>
+        Birth Date: <input type="date" name="dob"/>
+        Nationality: <input type="text" name="nationality" size="15"/>
+        Category:
+        <select name="category">
+            <option value="General">General</option>
+            <option value="OBC">OBC</option>
+            <option value="SC">SC</option>
+            <option value="ST">ST</option>
+            <option value="EWS">EWS</option>
+        </select>
+        <br><br>
+        Email Address: <input type="email" name="email" size="25"/>
+        Create Password: <input type="password" name="password" size="20"/>
+        <hr>
+
+        <h2>2. Family Information</h2>
+        Father's Full Name: <input type="text" name="father_name" size="25"/>
+        Contact: <input type="tel" name="father_contact" size="20"/>
+        <br><br>
+        Father's Email: <input type="email" name="father_email" size="25"/>
+        <br><br>
+        Mother's Full Name: <input type="text" name="mother_name" size="25"/>
+        Contact: <input type="tel" name="mother_contact" size="20"/>
+        <br><br>
+        Mother's Email: <input type="email" name="mother_email" size="25"/>
+        <hr>
+
+        <h2>3. Residential Information</h2>
+        Complete Street Address:<br>
+        <textarea name="address" rows="3" cols="50" placeholder="Enter your full residential address..."></textarea>
+        <br><br>
+        City: <input type="text" name="city" size="25"/>
+        Postal Code: <input type="text" name="postal_code" size="12"/>
+        <br><br>
+        State: <input type="text" name="state" size="18"/>
+        Country: <input type="text" name="country" size="15"/>
+        <hr>
+
+        <h2>4. Academic Information</h2>
+        Course Applied For:
+        <select name="course">
+            <option value="BE CSE">BE CSE</option>
+            <option value="BE CSE AI/ML">BE CSE AI/ML</option>
+            <option value="BE CSE AI & FT">BE CSE AI &amp; FT</option>
+        </select>
+        Academic Year:
+        <select name="year">
+            <option value="Year 1">Year 1</option>
+            <option value="Year 2">Year 2</option>
+            <option value="Year 3">Year 3</option>
+            <option value="Year 4">Year 4</option>
+        </select>
+        <hr>
+
+        <h2>5. Submitted Documents</h2>
+        Select the documents already submitted:
+        <br><br>
+        <input type="checkbox" name="docs" value="Aadhaar"/> Aadhaar Card
+        <input type="checkbox" name="docs" value="10th"/> Class 10 Marksheet
+        <input type="checkbox" name="docs" value="12th"/> Class 12 Marksheet
+        <br><br>
+        <input type="checkbox" name="docs" value="Migration"/> Migration Certificate
+        <input type="checkbox" name="docs" value="SLC"/> School Leaving Certificate
+        <br><br>
+        <input type="checkbox" name="docs" value="Character"/> Character Certificate
+        <input type="checkbox" name="docs" value="JEE"/> JEE Main Scorecard
+        <br><br>
+        <input type="checkbox" name="docs" value="Medical"/> Medical Fitness Certificate
+        <br><br>
+        Upload Recent Passport Size Photograph:
+        <input type="file" name="photo" accept=".jpg,.jpeg"/>
+        <br><br>
+        <input type="reset" value="Reset Form"/>
+        <input type="submit" value="Submit Form"/>
+    </form>
+</body>
+</html>
