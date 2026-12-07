@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My College Canteen</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f1e8;
+            margin: 20px;
+            color: #333333;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-direction: row;
+            background-color: #38594b;
+            color: white;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 23px;
+        }
+
+        .header p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .heading {
+            text-align: center;
+            color: #38594b;
+            margin-bottom: 20px;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: stretch;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .food-card {
+            box-sizing: border-box;
+            flex: 1 1 250px;
+            max-width: 350px;
+            background-color: white;
+            border: 2px solid #c8d5cc;
+            border-radius: 8px;
+            padding: 15px;
+        }
+
+        .food-card h3 {
+            color: #38594b;
+            margin-top: 0;
+        }
+
+        .food-card p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #b45309;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .special {
+            display: flex;
+            flex-direction: column;
+            background-color: #e2eadf;
+            padding: 18px;
+            border: 2px solid #9caf9f;
+            margin-top: 20px;
+        }
+
+        .special h2 {
+            color: #38594b;
+            margin-top: 0;
+        }
+
+        .special p {
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        .footer {
+            text-align: center;
+            background-color: #38594b;
+            color: white;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+
+            .food-card {
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>My College Canteen</h1>
+        <p>Fresh Food at Student Prices</p>
+    </div>
+
+    <h2 class="heading">Our Food Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+            <h3>1. Veg Sandwich</h3>
+            <p>Bread filled with cucumber, tomato, onion and cheese. A good option for a quick snack.</p>
+            <div class="price">Price: Rs. 50</div>
+        </div>
+
+        <div class="food-card">
+            <h3>2. Masala Dosa</h3>
+            <p>A crispy dosa filled with potato masala and served with sambhar and chutney.</p>
+            <div class="price">Price: Rs. 70</div>
+        </div>
+
+        <div class="food-card">
+            <h3>3. Paneer Roll</h3>
+            <p>A soft roll filled with paneer, onions and tasty green chutney.</p>
+            <div class="price">Price: Rs. 80</div>
+        </div>
+
+        <div class="food-card">
+            <h3>4. Cold Coffee</h3>
+            <p>Cold and creamy coffee with chocolate syrup. Perfect for a break between classes.</p>
+            <div class="price">Price: Rs. 60</div>
+        </div>
+
+        <div class="food-card">
+            <h3>5. Mango Shake</h3>
+            <p>A sweet mango shake made with milk and fresh mango pulp.</p>
+            <div class="price">Price: Rs. 65</div>
+        </div>
+
+        <div class="food-card">
+            <h3>6. Masala Chai</h3>
+            <p>Hot tea made with milk, ginger and cardamom. Best with evening snacks.</p>
+            <div class="price">Price: Rs. 20</div>
+        </div>
+
+    </div>
+
+    <div class="special">
+        <h2>Some More Information</h2>
+        <p><strong>Combo 1:</strong> Veg Sandwich + Cold Coffee - Rs. 100</p>
+        <p><strong>Combo 2:</strong> Masala Dosa + Masala Chai - Rs. 85</p>
+        <p><strong>Location:</strong> College Canteen, Ground Floor</p>
+        <p><strong>Timing:</strong> Monday to Saturday, 9 AM to 5 PM</p>
+    </div>
+
+    <div class="footer">
+        <p>Thank You! Visit Our Canteen Again.</p>
+    </div>
+
+</body>
+</html>
