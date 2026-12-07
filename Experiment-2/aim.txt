@@ -1,2 +1,2 @@
-Experiment No. 1.
-Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Experiment No. 2.
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
